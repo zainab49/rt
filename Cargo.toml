@@ -1,0 +1,15 @@
+[package]
+name = "rt"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "rt"
+path = "src/main.rs"
+
+[dependencies]
+rand = "0.8"
+rayon = "1.8"
+
+[profile.release]
+opt-level = 3
