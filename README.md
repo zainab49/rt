@@ -2,23 +2,8 @@
 
 A CPU ray tracer written from scratch in Rust, supporting multiple primitive shapes, physically-based shading, hard shadows, mirror reflections, and refraction.
 
----
-
-## Gallery
-
-> Images are rendered at 800×600 and saved as PPM. Convert to PNG with `ffmpeg -i scene.ppm scene.png` or any image viewer that supports PPM.
-
-**Scene 1 — Sphere on a checkerboard plane**
-![Scene 1](images/scene1_sphere.ppm)
-
-**Scene 2 — Cube with lower ambient light**
-![Scene 2](images/scene2_plane_cube.ppm)
-
-**Scene 3 — All object types (front view)**
-![Scene 3](images/scene3_all_objects.ppm)
-
-**Scene 4 — All object types (alternate angle)**
-![Scene 4](images/scene4_alt_angle.ppm)
+![Scene 4 — alternate angle](scene4_alt_angle.png)
+![Reflections](reflections.png)
 
 ---
 
