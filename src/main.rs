@@ -60,9 +60,9 @@ fn scene_1(reflections: bool) -> (Scene, Camera) {
 
     // Main sphere
     let sphere_mat = if reflections {
-        Material::metal(Vec3::new(0.2, 0.7, 0.3), 0.4)
+        Material::metal(Vec3::new(1.0, 0.41, 0.71), 0.4)
     } else {
-        Material::plastic(Vec3::new(0.2, 0.7, 0.3))
+        Material::plastic(Vec3::new(1.0, 0.41, 0.71))
     };
     scene.add(Sphere::new(Vec3::new(0.0, 0.5, -2.0), 1.5, sphere_mat));
 
@@ -70,7 +70,7 @@ fn scene_1(reflections: bool) -> (Scene, Camera) {
     scene.add(Sphere::new(
         Vec3::new(-2.5, -0.2, -3.0),
         0.8,
-        Material::plastic(Vec3::new(0.8, 0.3, 0.2)),
+        Material::plastic(Vec3::new(0.55, 0.2, 0.8)),
     ));
 
     scene.add_light(PointLight::white(Vec3::new(5.0, 8.0, 3.0), 1.0));
@@ -112,9 +112,9 @@ fn scene_2(reflections: bool) -> (Scene, Camera) {
 
     // Cube
     let cube_mat = if reflections {
-        Material::metal(Vec3::new(0.3, 0.4, 0.8), 0.5)
+        Material::metal(Vec3::new(0.2, 0.45, 0.9), 0.5)
     } else {
-        Material::plastic(Vec3::new(0.3, 0.4, 0.8))
+        Material::plastic(Vec3::new(0.2, 0.45, 0.9))
     };
     scene.add(Cube::centered_ext(
         Vec3::new(0.0, 0.0, -2.0),
@@ -177,25 +177,25 @@ fn build_all_objects_scene(
 
     // Sphere (left)
     let sphere_mat = if reflections {
-        Material::metal(Vec3::new(0.85, 0.25, 0.25), 0.6)
+        Material::metal(Vec3::new(1.0, 0.41, 0.71), 0.6)
     } else {
-        Material::plastic(Vec3::new(0.85, 0.25, 0.25))
+        Material::plastic(Vec3::new(1.0, 0.41, 0.71))
     };
     scene.add(Sphere::new(Vec3::new(-3.0, 0.5, -1.5), 1.5, sphere_mat));
 
     // Cube (centre)
     let cube_mat = if reflections {
-        Material::metal(Vec3::new(0.25, 0.45, 0.85), 0.45)
+        Material::metal(Vec3::new(0.55, 0.2, 0.8), 0.45)
     } else {
-        Material::plastic(Vec3::new(0.25, 0.45, 0.85))
+        Material::plastic(Vec3::new(0.55, 0.2, 0.8))
     };
     scene.add(Cube::centered(Vec3::new(0.5, 0.0, -1.5), 1.0, cube_mat));
 
     // Cylinder (right)
     let cyl_mat = if reflections {
-        Material::metal(Vec3::new(0.3, 0.75, 0.35), 0.35)
+        Material::metal(Vec3::new(1.0, 0.9, 0.1), 0.35)
     } else {
-        Material::plastic(Vec3::new(0.3, 0.75, 0.35))
+        Material::plastic(Vec3::new(1.0, 0.9, 0.1))
     };
     // centre.y = -1 + height/2 = -1 + 1.5 = 0.5
     scene.add(Cylinder::new(
